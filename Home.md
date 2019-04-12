@@ -1,0 +1,1 @@
+Welcome to the Bilkent-Companion wiki! We are a group of 6 students studying at the Bilkent University. For our CS102 course, we decided to create an app where Bilkent students can buy/sell items or enter items they have found on the campus that someone has lost. 
